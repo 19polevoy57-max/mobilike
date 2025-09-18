@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background-color: #0a74da;
+            color: white;
+            padding: 20px 40px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2rem;
+        }
+        .products-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 40px;
+            justify-content: center;
+        }
+        .product-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 280px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .product-info {
+            padding: 20px;
+        }
+        .product-info h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        .product-info p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        .price {
+            font-weight: 600;
+            margin-top: 10px;
+            color: #0a74da;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #eee;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Магазин Мобільних Аксесуарів та Телефонів</h1>
+</header>
+
+<main class="products-container">
+    <!-- Product 1 -->
+    <div class="product-card">
+        <img src="https://via.placeholder.com/280x200?text=iPhone+15" alt="iPhone 15">
+        <div class="product-info">
+            <h3>iPhone 15 Pro</h3>
+            <p>Потужний смартфон з чіпом A17 та дисплеєм Super Retina XDR.</p>
+            <div class="price">₴49,999</div>
+        </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+        <img src="https://via.placeholder.com/280x200?text=Samsung+S23" alt="Samsung Galaxy S23">
+        <div class="product-info">
+            <h3>Samsung Galaxy S23</h3>
+            <p>Флагман від Samsung з камерою 200Мп та AMOLED-дисплеєм.</p>
+            <div class="price">₴39,999</div>
+        </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+        <img src="https://via.placeholder.com/280x200?text=AirPods+Pro" alt="AirPods Pro">
+        <div class="product-info">
+            <h3>AirPods Pro 2</h3>
+            <p>Бездротові навушники з шумозаглушенням та Spatial Audio.</p>
+            <div class="price">₴8,499</div>
+        </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card">
+        <img src="https://via.placeholder.com/280x200?text=Чохол+iPhone" alt="Чохол для iPhone">
+        <div class="product-info">
+            <h3>Чохол для iPhone 15</h3>
+            <p>Силіконовий чохол з магнітами MagSafe, доступний у різних кольорах.</p>
+            <div class="price">₴899</div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    &copy; 2025 MobileStore. Усі права захищено.
+</footer>
+
+</body>
+</html>
